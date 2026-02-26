@@ -1,0 +1,8 @@
+C:\Users\Usuario\Downloads\ComaSeguro\ComaSeguro\obj\Debug\ComaSeguro.csproj.AssemblyReference.cache
+C:\Users\Usuario\Downloads\ComaSeguro\ComaSeguro\obj\Debug\ComaSeguro.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Downloads\ComaSeguro\ComaSeguro\bin\Debug\ComaSeguro.exe.config
+C:\Users\Usuario\Downloads\ComaSeguro\ComaSeguro\bin\Debug\ComaSeguro.exe
+C:\Users\Usuario\Downloads\ComaSeguro\ComaSeguro\bin\Debug\ComaSeguro.pdb
+C:\Users\Usuario\Downloads\ComaSeguro\ComaSeguro\obj\Debug\ComaSeguro.exe
+C:\Users\Usuario\Downloads\ComaSeguro\ComaSeguro\obj\Debug\ComaSeguro.pdb
+C:\Users\Usuario\Downloads\ComaSeguro\ComaSeguro\obj\Debug\ComaSeguro.exe.config

@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|C:\\Users\\Usuario\\Downloads\\ComaSeguro\\comaseguro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|solutionrelative:comaseguro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Interface\\IVenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|solutionrelative:ComaSeguro\\Interface\\IVenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Clases\\Alimento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|solutionrelative:ComaSeguro\\Clases\\Alimento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|c:\\users\\usuario\\downloads\\comaseguro\\comaseguro\\clases\\bebida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|solutionrelative:comaseguro\\clases\\bebida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Clases\\Producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F09FA3EA-261A-479A-8483-41B2988DF2D3}|ComaSeguro\\ComaSeguro.csproj|solutionrelative:ComaSeguro\\Clases\\Producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Alimento.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Clases\\Alimento.cs",
+              "RelativeDocumentMoniker": "ComaSeguro\\Clases\\Alimento.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Clases\\Alimento.cs",
+              "RelativeToolTip": "ComaSeguro\\Clases\\Alimento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T19:37:18.464Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bebida.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Clases\\Bebida.cs",
+              "RelativeDocumentMoniker": "ComaSeguro\\Clases\\Bebida.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Clases\\Bebida.cs",
+              "RelativeToolTip": "ComaSeguro\\Clases\\Bebida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T19:19:30.054Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IVenta.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Interface\\IVenta.cs",
+              "RelativeDocumentMoniker": "ComaSeguro\\Interface\\IVenta.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Interface\\IVenta.cs",
+              "RelativeToolTip": "ComaSeguro\\Interface\\IVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T19:17:40.881Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Program.cs",
+              "RelativeDocumentMoniker": "ComaSeguro\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Program.cs",
+              "RelativeToolTip": "ComaSeguro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T19:05:59.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Clases\\Producto.cs",
+              "RelativeDocumentMoniker": "ComaSeguro\\Clases\\Producto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\ComaSeguro\\ComaSeguro\\Clases\\Producto.cs",
+              "RelativeToolTip": "ComaSeguro\\Clases\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T19:08:35.542Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
